@@ -14,9 +14,14 @@ Birth of Frightful Finance : 03/10/2022
 
 ######## 03/16/2022 UPDATES ########
 * Social Visibility : In Progress
- ** Discord : 
+ ** Discord : FrightfulFinance#4825
 * Road Map : Drafting in Progress
- ** Medium : 
+ ** Medium : https://medium.com/@FrightfulDeFi
+
+
+######## 03/00/2022 UPDATES ########
+
+
 
 
 
